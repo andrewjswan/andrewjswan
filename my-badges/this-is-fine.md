@@ -4,8 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/andrewjswan/esphome-components/pull/76">#76</a>: OTA Fix for ESPHome 2026.0
-- <a href="https://github.com/andrewjswan/svitlobot/pull/41">#41</a>: Create .pre-commit-config.yaml
 - <a href="https://github.com/andrewjswan/actions/pull/95">#95</a>: CWE-190: Bump ESPHome version to 2026.1.2
 - <a href="https://github.com/andrewjswan/svitlobot/pull/58">#58</a>: 3.5.35: Add `HealthCheck` package
 - <a href="https://github.com/andrewjswan/svitlobot/pull/63">#63</a>: Add Documentation
