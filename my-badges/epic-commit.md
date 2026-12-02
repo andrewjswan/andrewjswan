@@ -17,6 +17,9 @@ Commits:
 - <a href="https://github.com/andrewjswan/svitlobot/commit/24ac7db6f66148764a66b439ad82817bc3f6e3a2">24ac7db</a>
 - <a href="https://github.com/andrewjswan/svitlobot/commit/0aa1bfcd8fccb490fcc863a295c01d80089fd274">0aa1bfc</a>
 - <a href="https://github.com/andrewjswan/svitlobot/commit/511bd3b9974cf33093a02346e4e2c694a5db3817">511bd3b</a>
+- <a href="https://github.com/andrewjswan/esphome-components/commit/20076bbfe2f67067a52e1b6a7a334399ab0ae362">20076bb</a>
+- <a href="https://github.com/andrewjswan/esphome-components/commit/134f3003edacc02dd3956cfa05bc18e1cb191579">134f300</a>
+- <a href="https://github.com/andrewjswan/esphome-components/commit/1679f3887201775d62f139909627d69a12a84869">1679f38</a>
 - <a href="https://github.com/andrewjswan/esphome-components/commit/6c4189546147cde3631b87fb5cfc02a2ef05fa29">6c41895</a>
 - <a href="https://github.com/andrewjswan/MediaPortal-1/commit/552d55c441e7773bb01575039169e00bce68f9ed">552d55c</a>
 - <a href="https://github.com/andrewjswan/EspHoMaTriXv2/commit/977444cf27b31227ad9efb4f98cc9675c2842dd1">977444c</a>
