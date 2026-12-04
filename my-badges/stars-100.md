@@ -4,7 +4,7 @@
 
 Repos:
 
-* <a href="https://github.com/andrewjswan/svitlobot">andrewjswan/svitlobot: ★34</a>
+* <a href="https://github.com/andrewjswan/svitlobot">andrewjswan/svitlobot: ★35</a>
 * <a href="https://github.com/andrewjswan/pixel-clock">andrewjswan/pixel-clock: ★19</a>
 * <a href="https://github.com/andrewjswan/matrix-lamp">andrewjswan/matrix-lamp: ★12</a>
 * <a href="https://github.com/andrewjswan/esphome-config">andrewjswan/esphome-config: ★6</a>
