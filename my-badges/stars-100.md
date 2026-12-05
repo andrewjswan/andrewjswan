@@ -27,6 +27,7 @@ Repos:
 * <a href="https://github.com/andrewjswan/mediaportal.images.weather">andrewjswan/mediaportal.images.weather: ★1</a>
 * <a href="https://github.com/andrewjswan/blackout-addons">andrewjswan/blackout-addons: ★1</a>
 * <a href="https://github.com/andrewjswan/ollama-ipex-addon">andrewjswan/ollama-ipex-addon: ★1</a>
+* <a href="https://github.com/andrewjswan/home-assistant-dewpoint">andrewjswan/home-assistant-dewpoint: ★1</a>
 * <a href="https://github.com/andrewjswan/duco-miner">andrewjswan/duco-miner: ★1</a>
 
 <sup>I have push, maintainer or admin permissions, so I'm definitely an author.<sup>
