@@ -4,6 +4,7 @@
 
 Commits:
 
+- <a href="https://github.com/andrewjswan/duco-miner/commit/46230ca303ec4bab90dd78a0ca1ee9a48882e8ef">46230ca</a>
 - <a href="https://github.com/andrewjswan/my-badges/commit/09b6908597dee013c187cbbb15ae1f207f31c7ad">09b6908</a>
 - <a href="https://github.com/andrewjswan/my-badges/commit/6aed0ccafc113b322885a0cae9e6265558568722">6aed0cc</a>
 - <a href="https://github.com/andrewjswan/pixel-clock/commit/dc3fcdc7f8a243d2ef07a67ea79e6247c5e111a1">dc3fcdc</a>

@@ -27,6 +27,8 @@ Pull requests:
 - <a href="https://github.com/andrewjswan/esphome-components/pull/117">#117</a>: Switch to `mkdocs-document-dates`
 - <a href="https://github.com/andrewjswan/pixel-clock/pull/102">#102</a>: Migrate from `ehmtxv2` to `pixel-clock` component
 - <a href="https://github.com/andrewjswan/esphome-components/pull/119">#119</a>: WebSocket: Socket Consumption API
+- <a href="https://github.com/andrewjswan/duco-miner/pull/20">#20</a>: Fix compilation on ESPHome 2026.x by including alloc_helpers.h
+- <a href="https://github.com/andrewjswan/duco-miner/pull/22">#22</a>: Bump version to `2026.12.1`
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
