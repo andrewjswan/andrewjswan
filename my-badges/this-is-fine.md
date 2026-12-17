@@ -29,6 +29,8 @@ Pull requests:
 - <a href="https://github.com/andrewjswan/esphome-components/pull/119">#119</a>: WebSocket: Socket Consumption API
 - <a href="https://github.com/andrewjswan/duco-miner/pull/20">#20</a>: Fix compilation on ESPHome 2026.x by including alloc_helpers.h
 - <a href="https://github.com/andrewjswan/duco-miner/pull/22">#22</a>: Bump version to `2026.12.1`
+- <a href="https://github.com/andrewjswan/esphome-components/pull/135">#135</a>: Shadow: Refactor component to run background lambdas with safe main-loop triggers
+- <a href="https://github.com/andrewjswan/esphome-components/pull/138">#138</a>: UDP Relay: Add version
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
