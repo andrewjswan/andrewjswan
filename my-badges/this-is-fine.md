@@ -31,6 +31,7 @@ Pull requests:
 - <a href="https://github.com/andrewjswan/duco-miner/pull/22">#22</a>: Bump version to `2026.12.1`
 - <a href="https://github.com/andrewjswan/esphome-components/pull/135">#135</a>: Shadow: Refactor component to run background lambdas with safe main-loop triggers
 - <a href="https://github.com/andrewjswan/esphome-components/pull/138">#138</a>: UDP Relay: Add version
+- <a href="https://github.com/andrewjswan/esphome-components/pull/140">#140</a>: ci: optimize build workflow to compile only affected components
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
