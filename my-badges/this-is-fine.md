@@ -28,6 +28,7 @@ Pull requests:
 - <a href="https://github.com/andrewjswan/esphome-components/pull/135">#135</a>: Shadow: Refactor component to run background lambdas with safe main-loop triggers
 - <a href="https://github.com/andrewjswan/esphome-components/pull/138">#138</a>: UDP Relay: Add version
 - <a href="https://github.com/andrewjswan/esphome-components/pull/140">#140</a>: ci: optimize build workflow to compile only affected components
+- <a href="https://github.com/MediaPortal/MediaPortal-1/pull/481">#481</a>: Release drafter
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
