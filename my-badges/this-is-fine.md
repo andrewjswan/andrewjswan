@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/Mediaportal-Plugin-Team/SQLite/pull/9">#9</a>: Add daily workflow to check and update SQLite
 - <a href="https://github.com/andrewjswan/matrix-lamp/pull/250">#250</a>: Effect: `Taste of Honey` optimization
 - <a href="https://github.com/andrewjswan/esphome-components/pull/105">#105</a>: Fastled Helper: remove `esphome.h`
 - <a href="https://github.com/andrewjswan/duco-miner/pull/3">#3</a>: Templates / Millestone
@@ -28,7 +27,6 @@ Pull requests:
 - <a href="https://github.com/andrewjswan/esphome-components/pull/135">#135</a>: Shadow: Refactor component to run background lambdas with safe main-loop triggers
 - <a href="https://github.com/andrewjswan/esphome-components/pull/138">#138</a>: UDP Relay: Add version
 - <a href="https://github.com/andrewjswan/esphome-components/pull/140">#140</a>: ci: optimize build workflow to compile only affected components
-- <a href="https://github.com/MediaPortal/MediaPortal-1/pull/481">#481</a>: Release drafter
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
